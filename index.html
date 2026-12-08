@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Đào Khánh Huyền</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Portfolio của Đào Khánh Huyền: chăm sóc khách hàng và quan hệ đối tác tại Hà Nội.">
+<meta name="description" content="Portfolio của Đào Khánh Huyền: phát triển kinh doanh và quan hệ đối tác B2B tại Hà Nội.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet">
@@ -13,14 +13,14 @@
   /* Bố cục: màn mở đầu xanh điện có vệt nắng, chìm dần vào nền đêm; các mục bên dưới là bảng tối với chữ lớn */
   :root {
     color-scheme: dark;
-    --xanh: #1f4fe6;
-    --xanh-sang: #4f7bff;
-    --xanh-dem: #0b1c72;
-    --dem: #05070f;
-    --chu: #f3f6ff;
-    --phu: #a9b3d6;
-    --vien: rgba(255,255,255,.14);
-    --kinh: rgba(255,255,255,.07);
+    --xanh: #1e919e;
+    --xanh-sang: #12cade;
+    --xanh-dem: #0d464d;
+    --dem: #1b6c75;
+    --chu: #f4fdfe;
+    --phu: #def9fc;
+    --vien: rgba(255,255,255,.28);
+    --kinh: rgba(255,255,255,.12);
     --do: #ff5468;
     --chu-lon: "Unbounded", "Be Vietnam Pro", system-ui, sans-serif;
     --chu-than: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
@@ -29,7 +29,7 @@
   html { scroll-behavior: smooth; scroll-padding-top: 90px; }
   body {
     margin: 0;
-    background: var(--dem);
+    background: linear-gradient(180deg, #1b6c75 0%, #238792 45%, #19a4b3 100%) fixed;
     color: var(--chu);
     font-family: var(--chu-than);
     font-size: 16px;
@@ -54,7 +54,7 @@
     display: flex; align-items: center; gap: 4px;
     max-width: calc(100% - 24px);
     padding: 6px;
-    background: rgba(8,18,70,.55);
+    background: rgba(9,43,47,.55);
     border: 1px solid var(--vien);
     border-radius: 999px;
     backdrop-filter: blur(14px);
@@ -74,8 +74,8 @@
     position: relative; isolation: isolate; overflow: hidden;
     padding-block: 120px 0;
     background:
-      radial-gradient(60% 55% at 0% 32%, rgba(255,255,255,.95), rgba(170,195,255,.55) 18%, transparent 46%),
-      linear-gradient(180deg, #2a5cf2 0%, var(--xanh) 52%, #12309e 78%, var(--dem) 100%);
+      radial-gradient(60% 55% at 0% 32%, rgba(255,255,255,.95), rgba(176,241,249,.55) 18%, transparent 46%),
+      linear-gradient(180deg, #19a4b3 0%, var(--xanh) 52%, #238792 78%, var(--dem) 100%);
   }
   .mo-dau::before {
     content: ""; position: absolute; inset: 0; z-index: -1;
@@ -112,7 +112,7 @@
     margin: 44px 0 10px;
     font-family: var(--chu-lon); font-size: clamp(54px, 9vw, 112px); font-weight: 800; line-height: 1.08; letter-spacing: -.03em;
     color: #fff;
-    text-shadow: 1px 1px 0 #c9d6ff, 2px 2px 0 #b6c6fb, 3px 3px 0 #a3b6f6, 4px 4px 0 #8fa5f0, 5px 5px 0 #7b94ea, 6px 6px 0 #6783e2, 7px 7px 0 #5372d9, 8px 8px 0 #3f61cf, 10px 14px 24px rgba(4,16,80,.45);
+    text-shadow: 1px 1px 0 #cdf6fb, 2px 2px 0 #bbf0f6, 3px 3px 0 #a9e9f0, 4px 4px 0 #3ec7d6, 5px 5px 0 #33bfcf, 6px 6px 0 #32adbb, 7px 7px 0 #319ba7, 8px 8px 0 #308993, 10px 14px 24px rgba(7,49,53,.45);
     transform: rotate(-6deg) skewX(-6deg);
     transform-origin: left bottom;
     animation: noi-len 1.1s cubic-bezier(.2,.8,.2,1) both;
@@ -120,7 +120,7 @@
   @keyframes noi-len { from { opacity: 0; transform: rotate(-6deg) skewX(-6deg) translateY(40px); } }
   h1 { margin: 26px 0 4px; font-family: var(--chu-lon); font-size: clamp(28px, 3.6vw, 40px); font-weight: 700; line-height: 1.2; letter-spacing: -.01em; }
   .vai { margin: 0 0 16px; font-weight: 700; }
-  .gioi-thieu { margin: 0 0 26px; max-width: 52ch; color: #e3e9ff; }
+  .gioi-thieu { margin: 0 0 26px; max-width: 52ch; color: #e5fbfd; }
   .nut-nhom { display: flex; flex-wrap: wrap; gap: 12px; }
   .nut {
     display: inline-flex; align-items: center; gap: 8px;
@@ -136,7 +136,7 @@
   }
   .nut:hover { transform: translateY(-2px); background: rgba(255,255,255,.12); }
   .nut.trang { background: #fff; border-color: #fff; color: var(--xanh-dem); }
-  .nut.trang:hover { background: #e8eeff; }
+  .nut.trang:hover { background: #eafbfd; }
   .dau-cong { margin: 26px 0 0; font-size: 20px; font-weight: 700; letter-spacing: 8px; }
 
   .cot-anh { position: relative; align-self: stretch; display: flex; flex-direction: column; justify-content: flex-end; min-height: 560px; }
@@ -146,7 +146,7 @@
   }
   .the-noi div { font-size: 14px; line-height: 1.4; }
   .the-noi b { display: block; font-family: var(--chu-lon); font-size: 15px; font-weight: 700; }
-  .the-noi span { color: #dbe3ff; }
+  .the-noi span { color: #def9fc; }
   .chan-dung { position: relative; width: 100%; max-width: 470px; margin: 0 auto; }
   .chan-dung::before {
     content: ""; position: absolute; left: 8%; right: 8%; bottom: 6%; height: 70%; z-index: -1;
@@ -170,7 +170,7 @@
   .o-pixel i { aspect-ratio: 1; background: rgba(255,255,255,.07); }
   .o-pixel i:nth-child(3n) { background: rgba(255,255,255,.14); }
   .o-pixel i:nth-child(5n+2) { background: transparent; }
-  .o-pixel i:nth-child(7n+4) { background: rgba(160,185,255,.2); }
+  .o-pixel i:nth-child(7n+4) { background: rgba(167,240,248,.2); }
 
   /* Các mục tối */
   section { padding-block: 110px 0; }
@@ -187,7 +187,7 @@
   .ho-so { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
   .tuyen-bo { display: inline-flex; align-items: center; gap: 14px; margin: 0 0 30px; padding: 14px 20px; border: 1px solid var(--vien); font-size: 15px; }
   .phu-de { margin: 0 0 18px; font-family: var(--chu-lon); font-size: clamp(22px, 2.6vw, 30px); font-weight: 700; line-height: 1.2; text-transform: uppercase; }
-  .kinh { padding: 26px; background: linear-gradient(160deg, rgba(79,123,255,.18), rgba(255,255,255,.03)); border: 1px solid rgba(120,150,255,.35); border-radius: 6px; }
+  .kinh { padding: 26px; background: linear-gradient(160deg, rgba(18,202,222,.18), rgba(255,255,255,.03)); border: 1px solid rgba(33,217,237,.35); border-radius: 6px; }
   .kinh-dau { display: flex; align-items: center; gap: 14px; margin: 0 0 20px; font-family: var(--chu-lon); font-size: 15px; font-style: italic; font-weight: 700; text-transform: uppercase; }
   .kinh-dau::after { content: ""; flex: 1; height: 6px; border-radius: 6px; background: linear-gradient(90deg, rgba(255,255,255,.6), transparent); }
   .so-lieu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; margin: 0; }
@@ -210,14 +210,14 @@
   .chi-tiet { grid-column: 2 / -1; }
   .ten-mang { margin: 14px 0 6px; color: #fff; font-size: 14px; font-weight: 700; }
   ul { margin: 8px 0 0; padding-left: 18px; }
-  li { margin-bottom: 6px; color: #d7dcf0; }
+  li { margin-bottom: 6px; color: #d9ecee; }
   li::marker { color: var(--xanh-sang); }
   .ghi-chu { margin: 14px 0 0; color: var(--phu); font-size: 14px; }
 
   /* Học vấn, thành tích, kỹ năng */
   .hai-cot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .the { padding: 26px; background: var(--kinh); border: 1px solid var(--vien); border-radius: 6px; transition: border-color .3s, transform .3s; }
-  .the:hover { border-color: rgba(120,150,255,.6); transform: translateY(-3px); }
+  .the:hover { border-color: rgba(33,217,237,.6); transform: translateY(-3px); }
   .the h3 { margin: 0 0 6px; font-family: var(--chu-lon); font-size: 18px; font-weight: 700; line-height: 1.35; }
   .the p { margin: 0; color: var(--phu); }
   .thanh-tich { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
@@ -227,15 +227,16 @@
   .nhom-ky-nang h3 { margin: 0; font-family: var(--chu-lon); font-size: 15px; font-weight: 700; text-transform: uppercase; }
   .chip { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
   .chip li { margin: 0; padding: 8px 16px; border: 1px solid var(--vien); border-radius: 999px; color: var(--chu); font-size: 14px; font-weight: 500; transition: background .2s, border-color .2s; }
-  .chip li:hover { background: rgba(79,123,255,.2); border-color: var(--xanh-sang); }
+  .chip li:hover { background: rgba(18,202,222,.2); border-color: var(--xanh-sang); }
 
   /* Chứng chỉ */
-  .chung-chi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; padding: 22px; background: linear-gradient(160deg, rgba(79,123,255,.18), rgba(255,255,255,.03)); border: 1px solid rgba(120,150,255,.35); border-radius: 6px; }
-  .khung-anh-cc { aspect-ratio: 4 / 3; max-width: 100%; overflow: hidden; border-radius: 4px; background: rgba(5,7,15,.5); }
+  .chung-chi + .chung-chi { margin-top: 16px; }
+  .chung-chi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; padding: 22px; background: linear-gradient(160deg, rgba(18,202,222,.18), rgba(255,255,255,.03)); border: 1px solid rgba(33,217,237,.35); border-radius: 6px; }
+  .khung-anh-cc { aspect-ratio: 4 / 3; max-width: 100%; overflow: hidden; border-radius: 4px; background: rgba(13,70,77,.4); }
   .khung-anh-cc img { display: block; width: 100%; height: 100%; object-fit: contain; }
-  .cho-anh { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; height: 100%; padding: 20px; border: 1.5px dashed rgba(160,185,255,.5); border-radius: 4px; color: var(--phu); font-size: 14px; text-align: center; }
+  .cho-anh { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; height: 100%; padding: 20px; border: 1.5px dashed rgba(167,240,248,.5); border-radius: 4px; color: var(--phu); font-size: 14px; text-align: center; }
   .cho-anh p { margin: 0; }
-  .dau-cc { width: 64px; height: 64px; border: 2px solid var(--xanh-sang); border-radius: 50%; box-shadow: inset 0 0 0 6px rgba(79,123,255,.25); }
+  .dau-cc { width: 64px; height: 64px; border: 2px solid var(--xanh-sang); border-radius: 50%; box-shadow: inset 0 0 0 6px rgba(18,202,222,.25); }
   .noi-dung-cc h3 { margin: 14px 0 8px; font-family: var(--chu-lon); font-size: clamp(24px, 3vw, 34px); font-weight: 700; line-height: 1.25; }
   .noi-dung-cc p { margin: 0; max-width: 42ch; color: var(--phu); }
   .noi-dung-cc .huy-hieu { margin-left: 0; }
@@ -245,10 +246,10 @@
   .lien-he .luoi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
   .a-cong { font-family: var(--chu-lon); font-size: clamp(120px, 20vw, 240px); font-weight: 800; line-height: .8; color: transparent; -webkit-text-stroke: 2px rgba(255,255,255,.75); }
   .lien-he .tieu-de { margin-bottom: 14px; font-size: clamp(30px, 4.6vw, 52px); }
-  .lien-he .loi-moi { margin: 0 0 24px; color: #dfe6ff; }
+  .lien-he .loi-moi { margin: 0 0 24px; color: #e1fafd; }
   .dong-lien-he { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding-block: 16px; border-top: 1px solid rgba(255,255,255,.25); }
   .dong-lien-he:last-of-type { border-bottom: 1px solid rgba(255,255,255,.25); }
-  .dong-lien-he small { display: block; color: #c9d4ff; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+  .dong-lien-he small { display: block; color: #cdf6fb; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
   .dong-lien-he a, .dong-lien-he span.gia-tri { font-family: var(--chu-lon); font-size: clamp(16px, 2vw, 20px); font-weight: 500; text-decoration: none; overflow-wrap: anywhere; user-select: all; }
   .chep { padding: 8px 16px; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; background: none; color: #fff; font: 600 13px var(--chu-than); cursor: pointer; }
   .chep:hover { background: #fff; color: var(--xanh-dem); }
@@ -305,12 +306,12 @@
   <span class="vet-nang v2" aria-hidden="true"></span>
   <div class="rong luoi-mo-dau">
     <div class="cot-chu">
-      <p class="nhan-tren">Chăm sóc khách hàng<br>&amp; Quan hệ đối tác</p>
+      <p class="nhan-tren">Phát triển kinh doanh<br>&amp; Quan hệ đối tác</p>
       <p class="nam">2026 <span class="sao" aria-hidden="true"></span><span class="sao nho" aria-hidden="true"></span></p>
       <p class="chu-noi" aria-hidden="true">KẾT<br>NỐI</p>
       <h1>Đào Khánh Huyền</h1>
       <p class="vai">Giữ kết nối giữa khách hàng và doanh nghiệp</p>
-      <p class="gioi-thieu">Hơn 5 năm làm việc trực tiếp với khách hàng và đối tác. Tôi đã đi qua khách sạn, dịch vụ, dược phẩm và công nghệ thông tin. Hiện tôi tìm thêm một công việc thứ hai về chăm sóc khách hàng.</p>
+      <p class="gioi-thieu">Hơn 5 năm làm việc trực tiếp với khách hàng và đối tác. Tôi đã đi qua khách sạn, dịch vụ, dược phẩm và công nghệ thông tin. Từ 2024, tôi hỗ trợ kinh doanh B2B (khách hàng doanh nghiệp) trong ngành công nghệ thông tin. Hiện tôi tìm một công việc toàn thời gian ở vị trí trợ lý kinh doanh hoặc quan hệ đối tác.</p>
       <div class="nut-nhom">
         <a class="nut trang" href="#lien-he">Liên hệ với tôi</a>
         <a class="nut" href="#kinh-nghiem">Xem kinh nghiệm</a>
@@ -336,7 +337,7 @@
       <h2 class="tieu-de hien">Hồ sơ</h2>
       <div class="ho-so">
         <div class="hien">
-          <p class="tuyen-bo">Tìm công việc thứ hai về chăm sóc khách hàng. Sống và làm việc tại Hà Nội. <span class="sao" aria-hidden="true"></span></p>
+          <p class="tuyen-bo">Tìm công việc toàn thời gian về phát triển kinh doanh và quan hệ đối tác. Sống và làm việc tại Hà Nội. <span class="sao" aria-hidden="true"></span></p>
           <p class="phu-de">Khách hàng &amp; Đối tác</p>
           <div class="kinh">
             <p class="kinh-dau">Con số nổi bật</p>
@@ -344,7 +345,7 @@
               <div><dt>5+ năm</dt><dd>làm việc trực tiếp với khách hàng</dd></div>
               <div><dt>Top 3</dt><dd>doanh thu tháng tại Morpheus VietNam</dd></div>
               <div><dt>2 lần</dt><dd>nhân viên loại KiB tại Evotek, mức Tốt</dd></div>
-              <div><dt>B2</dt><dd>tiếng Anh, có trao đổi với khách nước ngoài</dd></div>
+              <div><dt>B1</dt><dd>tiếng Anh, có trao đổi với khách nước ngoài</dd></div>
             </dl>
           </div>
         </div>
@@ -352,7 +353,7 @@
           <p class="nhan-muc">Tôi mang đến</p>
           <div class="kinh"><h3>Hiểu khách trước khi tư vấn</h3><p>Tìm hiểu nhu cầu, đề xuất giải pháp phù hợp và theo khách đến khi dùng dịch vụ.</p></div>
           <div class="kinh"><h3>Một đầu mối cho mọi việc</h3><p>Kết nối khách hàng, đối tác và các bộ phận nội bộ để việc chạy đúng tiến độ.</p></div>
-          <div class="kinh"><h3>Giữ hạn chót</h3><p>Quen xử lý việc gấp, theo dõi hợp đồng và báo cáo định kỳ cho Ban Lãnh đạo.</p></div>
+          <div class="kinh"><h3>Hồ sơ gọn, đúng hạn</h3><p>Chuẩn bị báo giá, hồ sơ nhân sự cho thầu, theo dõi hợp đồng và báo cáo định kỳ cho Ban Lãnh đạo.</p></div>
         </div>
       </div>
     </div>
@@ -375,12 +376,16 @@
             <li>Tiếp nhận yêu cầu nhân sự, phân tích nhu cầu và phối hợp với các bộ phận chuyên môn để đề xuất nguồn lực phù hợp.</li>
             <li>Theo dõi suốt quá trình cung ứng dịch vụ: giới thiệu nhân sự, phỏng vấn, triển khai, gia hạn, thay thế và kết thúc hợp tác.</li>
             <li>Làm đầu mối giữa khách hàng, đối tác và nội bộ. Tiếp nhận phản hồi, xử lý phát sinh và đảm bảo tiến độ.</li>
-            <li>Phối hợp xây dựng báo giá, đề xuất thương mại. Theo dõi hợp đồng, xác nhận khối lượng dịch vụ và tiến độ thanh toán.</li>
+            <li>Phối hợp xây dựng báo giá, đề xuất thương mại cho khách hàng doanh nghiệp.</li>
+            <li>Chuẩn bị phần hồ sơ nhân sự cho hồ sơ dự thầu: đối chiếu yêu cầu của bên mời thầu, rà soát CV, bằng cấp, hợp đồng lao động và chuẩn hóa CV theo mẫu công ty.</li>
+            <li>Quản lý bảng dữ liệu đối tác, hợp đồng, phụ lục và PO (đơn đặt hàng), cập nhật khi có hợp đồng mới.</li>
+            <li>Nghiệm thu khối lượng dịch vụ hằng tháng với khách hàng trước ngày 5, phối hợp Kế toán theo dõi xuất hóa đơn và thanh toán.</li>
           </ul>
           <p class="ten-mang">PMO và Kế hoạch</p>
           <ul>
             <li>Tổng hợp, theo dõi kế hoạch nhân sự và kế hoạch hoạt động của các đơn vị.</li>
             <li>Theo dõi biến động nhân sự, tình hình sử dụng nguồn lực, lập báo cáo định kỳ trình Ban Lãnh đạo.</li>
+            <li>Tổ chức họp giao ban: mời họp, chuẩn bị nội dung và gửi biên bản họp.</li>
             <li>Đôn đốc tiến độ và phối hợp xử lý các vấn đề phát sinh.</li>
           </ul>
           <p class="ghi-chu">Trước đó tại Evotek: Nhân viên Lễ tân - Hành chính, 05/2023 – 04/2024.</p>
@@ -448,7 +453,7 @@
       <h2 class="tieu-de hien">Học vấn</h2>
       <div class="hai-cot">
         <div class="the hien"><p class="nhan-muc">Chuyên ngành</p><h3>Quản trị khách sạn</h3><p>Học viện Phụ nữ Việt Nam</p></div>
-        <div class="the hien"><p class="nhan-muc">Ngoại ngữ</p><h3>Tiếng Anh B2</h3><p>Tiếng Trung cơ bản</p></div>
+        <div class="the hien"><p class="nhan-muc">Ngoại ngữ</p><h3>Tiếng Anh B1</h3><p>Tiếng Trung HSK2</p></div>
       </div>
     </div>
   </section>
@@ -477,17 +482,28 @@
         </ul>
       </div>
       <div class="nhom-ky-nang hien">
+        <h3>Hồ sơ kinh doanh</h3>
+        <ul class="chip">
+          <li>Báo giá, đề xuất thương mại</li>
+          <li>Hồ sơ dự thầu (phần nhân sự, năng lực)</li>
+          <li>Theo dõi hợp đồng, phụ lục, PO</li>
+          <li>Quản lý dữ liệu khách hàng, hợp đồng</li>
+          <li>Nghiệm thu dịch vụ, theo dõi hóa đơn và thanh toán</li>
+          <li>Biên bản họp, báo cáo định kỳ</li>
+        </ul>
+      </div>
+      <div class="nhom-ky-nang hien">
         <h3>Điều phối</h3>
         <ul class="chip">
           <li>Đầu mối kết nối khách hàng và các bộ phận nội bộ</li>
           <li>Quản lý tiến độ, xử lý việc gấp đúng hạn</li>
-          <li>Theo dõi hợp đồng và tổng hợp báo cáo</li>
+          <li>Tổng hợp báo cáo trình Ban Lãnh đạo</li>
         </ul>
       </div>
       <div class="nhom-ky-nang hien">
         <h3>Công cụ</h3>
         <ul class="chip">
-          <li>Bộ Microsoft</li>
+          <li>Bộ Microsoft (Excel, Word, PowerPoint, Outlook)</li>
           <li>Google Sheets</li>
           <li>Công cụ AI</li>
         </ul>
@@ -498,6 +514,20 @@
   <section id="chung-chi">
     <div class="rong">
       <h2 class="tieu-de hien">Chứng chỉ</h2>
+      <article class="chung-chi hien">
+        <div class="khung-anh-cc">
+          <!-- Khi có ảnh chứng chỉ: thay khối .cho-anh bằng <img src="..." alt="Chứng chỉ Business Development của Đào Khánh Huyền"> -->
+          <div class="cho-anh">
+            <span class="dau-cc" aria-hidden="true"></span>
+            <p>Ảnh chứng chỉ sẽ cập nhật</p>
+          </div>
+        </div>
+        <div class="noi-dung-cc">
+          <span class="huy-hieu">Đã hoàn thành</span>
+          <h3>Chứng chỉ Business Development</h3>
+          <p>SEONGON John Academy. Học về tìm kiếm khách hàng, xây dựng quan hệ và phát triển kinh doanh B2B.</p>
+        </div>
+      </article>
       <article class="chung-chi hien">
         <div class="khung-anh-cc">
           <!-- Khi có ảnh chứng chỉ: thay khối .cho-anh bằng <img src="..." alt="Chứng chỉ AI Agent của Đào Khánh Huyền"> -->
